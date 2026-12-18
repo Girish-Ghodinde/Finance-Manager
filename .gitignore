@@ -1,0 +1,8 @@
+# Your personal money data stays on your computer
+expenses.json
+expenses.json.bak
+expenses.json.tmp
+__pycache__/
+*.pyc
+.idea/
+.venv/
